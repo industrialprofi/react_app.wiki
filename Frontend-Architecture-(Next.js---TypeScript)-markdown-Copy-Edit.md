@@ -9,15 +9,15 @@
 
 ## 2. Структура проекта
 
-src/
-pages/ # Маршруты Next.js
-components/ # Повторно используемые UI-компоненты
-features/ # Логика конкретных функций (модули)
-hooks/ # Кастомные React-хуки
-store/ # Zustand store (глобальное состояние)
-services/ # Запросы к API (React Query)
-styles/ # Глобальные стили
-types/ # Общие TypeScript типы
+* src/
+* pages/ # Маршруты Next.js
+* components/ # Повторно используемые UI-компоненты
+* features/ # Логика конкретных функций (модули)
+* hooks/ # Кастомные React-хуки
+* store/ # Zustand store (глобальное состояние)
+* services/ # Запросы к API (React Query)
+* styles/ # Глобальные стили
+* types/ # Общие TypeScript типы
 
 
 
